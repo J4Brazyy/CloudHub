@@ -1,3 +1,7 @@
+-- main.lua inside your GitHub
+print("CloudHub Loaded ✅")
+
+-- your key system / GUI goes here
 -- Place this script in StarterPlayerScripts as a LocalScript
 
 local Players = game:GetService("Players")
